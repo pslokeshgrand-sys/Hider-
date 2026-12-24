@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="vault_media/" />
+    <exclude domain="file" path="vault_thumbs/" />
+    <exclude domain="sharedpref" path="glass_vault_security_prefs.xml" />
+    <exclude domain="database" path="glass_vault.db" />
+</full-backup-content>
